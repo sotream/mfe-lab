@@ -24,10 +24,10 @@
   "devDependencies": {
     "@axe-core/playwright": "catalog:",
     "@eslint/js": "^10.0.1",
-    "@module-federation/enhanced": "^2.9.3",
+    "@module-federation/enhanced": "^2.9.4",
     "@playwright/test": "^1.65.1",
-    "@rspack/cli": "^2.3.3",
-    "@rspack/core": "^2.3.3",
+    "@rspack/cli": "^2.3.4",
+    "@rspack/core": "^2.3.4",
     "@rspack/dev-server": "^2.2.2",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/react": "^16.3.3",
