@@ -37,13 +37,13 @@
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-jsx-a11y": "catalog:",
     "eslint-plugin-react-hooks": "^7.1",
-    "eslint-plugin-sonarjs": "^4.2.2",
+    "eslint-plugin-sonarjs": "^4.2.3",
     "globals": "^17.14",
     "jsdom": "^31",
     "path-to-regexp": "6.3.0",
     "prettier": "^3.10",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.73",
+    "typescript-eslint": "^8.74",
     "vite": "^8.3",
     "vitest": "^5.1"
   }
