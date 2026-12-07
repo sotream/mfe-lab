@@ -38,7 +38,7 @@
     "eslint-plugin-jsx-a11y": "catalog:",
     "eslint-plugin-react-hooks": "^7.1",
     "eslint-plugin-sonarjs": "^4.2.3",
-    "globals": "^17.14",
+    "globals": "^17.15",
     "jsdom": "^31",
     "path-to-regexp": "6.3.0",
     "prettier": "^3.10",
