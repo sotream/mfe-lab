@@ -13,10 +13,10 @@
     "build": "rolldown -c"
   },
   "dependencies": {
-    "@electric-sql/pglite": "^0.6.1",
+    "@electric-sql/pglite": "^0.6.3",
     "@fastify/jwt": "^10.2.9",
     "@fastify/rate-limit": "catalog:",
-    "@fastify/swagger": "^9.9.5",
+    "@fastify/swagger": "^9.10.0",
     "@fastify/swagger-ui": "^6.1.5",
     "fastify": "^5.12.8",
     "fastify-type-provider-zod": "^7.0.0",
@@ -25,7 +25,7 @@
   },
   "devDependencies": {
     "@types/pg": "^8.23.1",
-    "rolldown": "^1.4.0"
+    "rolldown": "^1.5.0"
   },
   "engines": {
     "node": "26.x"
