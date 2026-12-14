@@ -3,7 +3,7 @@ packages:
   - packages/*
 catalog:
   '@reduxjs/toolkit': ^2.16.0
-  '@tanstack/react-query': ^5.108.4
+  '@tanstack/react-query': ^5.108.7
   react: ^19.3.1
   react-dom: ^19.3.1
   react-redux: ^9.3.1
@@ -15,7 +15,7 @@ catalog:
   eslint-plugin-jsx-a11y: ^6.10.2
   vue: 3.5.47
   vue-loader: ^17.4.2
-  vue-tsc: ^3.3.14
+  vue-tsc: ^3.4.1
   '@vitejs/plugin-vue': ^6.1.1
 minimumReleaseAgeExclude:
   - '@tanstack/query-core@5.108.2'
