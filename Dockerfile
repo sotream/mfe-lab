@@ -1,5 +1,5 @@
 # Build: install, build all apps, and deploy the API's production deps.
-FROM node:26-slim@sha256:d1bc497dd8ceb2b022365a924f667bca16d1cfe64079911ede70f426a8346818 AS build
+FROM node:26-slim@sha256:a74d637856659a6f5bb7e8e815a0c9c0be1901711ae0d0279c1e8a53e8d0c27e AS build
 # Node 26 no longer bundles corepack.
 RUN npm install -g corepack && corepack enable
 WORKDIR /repo
@@ -7,7 +7,7 @@ COPY . .
 RUN corepack install && pnpm install --frozen-lockfile && pnpm build \
   && pnpm --filter @mfe/api deploy --prod /out/api
 
-FROM node:26-slim@sha256:d1bc497dd8ceb2b022365a924f667bca16d1cfe64079911ede70f426a8346818 AS api
+FROM node:26-slim@sha256:a74d637856659a6f5bb7e8e815a0c9c0be1901711ae0d0279c1e8a53e8d0c27e AS api
 ENV NODE_ENV=production HOST=0.0.0.0
 WORKDIR /app
 COPY --from=build --chown=node:node /out/api .
